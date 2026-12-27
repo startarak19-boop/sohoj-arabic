@@ -1,0 +1,47 @@
+name: Build Android APK
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Checkout app source
+        uses: actions/checkout@v4
+      - name: Set up Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Set up Gradle 8.9
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+      - name: Prepare Android SDK
+        run: sdkmanager "platforms;android-35" "build-tools;34.0.0"
+      - name: Build APK with bundled Arabic lessons
+        run: gradle -p android --no-daemon :app:assembleDebug
+      - name: Verify the APK and prepare download
+        run: |
+          cp android/app/build/outputs/apk/debug/app-debug.apk sohoj-arabic-2.0.apk
+          "$ANDROID_HOME/build-tools/34.0.0/apksigner" verify --verbose sohoj-arabic-2.0.apk
+          unzip -l sohoj-arabic-2.0.apk | grep -E 'assets/(index.html|vocabulary.json|saudi-phrases.json)'
+      - name: Store Android APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: sohoj-arabic-2.0-apk
+          path: sohoj-arabic-2.0.apk
+      - name: Publish installable test APK
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "apk-v2.0-${GITHUB_RUN_NUMBER}" sohoj-arabic-2.0.apk \
+            --target "$GITHUB_SHA" \
+            --title "Sohoj Arabic 2.0 - Android test APK" \
+            --notes "Personal testing build with the Arabic vocabulary bundled for offline learning. Audio depends on Android Arabic text-to-speech. Debug signing may change between builds." \
+            --prerelease
