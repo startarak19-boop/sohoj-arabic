@@ -1,0 +1,690 @@
+[
+  {
+    "ar": "هلا",
+    "pron": "হালা",
+    "meaning": "হ্যালো / স্বাগতম",
+    "category": "অভিবাদন",
+    "kind": "word",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "يا هلا",
+    "pron": "ইয়া হালা",
+    "meaning": "অনেক স্বাগতম",
+    "category": "অভিবাদন",
+    "kind": "phrase",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "شلونك؟",
+    "pron": "শ্লোনাক?",
+    "meaning": "কেমন আছেন? (নাজদি/উপসাগরীয়)",
+    "category": "অভিবাদন",
+    "kind": "word",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "كيفك؟",
+    "pron": "কেইফাক?",
+    "meaning": "কেমন আছেন?",
+    "category": "অভিবাদন",
+    "kind": "word",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "تمام",
+    "pron": "তামাম",
+    "meaning": "ভালো / ঠিক আছে",
+    "category": "অভিবাদন",
+    "kind": "word",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "الحمد لله",
+    "pron": "আলহামদুলিল্লাহ",
+    "meaning": "সব প্রশংসা আল্লাহর",
+    "category": "অভিবাদন",
+    "kind": "phrase",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "يعطيك العافية",
+    "pron": "ইয়া'তিক আল-আফিয়া",
+    "meaning": "আপনার পরিশ্রমের জন্য ধন্যবাদ",
+    "category": "অভিবাদন",
+    "kind": "phrase",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "الله يسلمك",
+    "pron": "আল্লাহ ইয়াসাল্লিমাক",
+    "meaning": "আল্লাহ আপনাকে ভালো রাখুন",
+    "category": "অভিবাদন",
+    "kind": "phrase",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "معليش",
+    "pron": "মা'লেশ",
+    "meaning": "কিছু মনে করবেন না / সমস্যা নেই",
+    "category": "অভিবাদন",
+    "kind": "word",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "أبشر",
+    "pron": "আবশির",
+    "meaning": "অবশ্যই, ব্যবস্থা করছি",
+    "category": "কর্মক্ষেত্র",
+    "kind": "word",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "إن شاء الله",
+    "pron": "ইনশাআল্লাহ",
+    "meaning": "আল্লাহ চাইলে",
+    "category": "দৈনন্দিন জীবন",
+    "kind": "phrase",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "خلاص",
+    "pron": "খালাস",
+    "meaning": "হয়ে গেছে / যথেষ্ট",
+    "category": "দৈনন্দিন জীবন",
+    "kind": "word",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "يلا",
+    "pron": "ইয়াল্লা",
+    "meaning": "চলো / তাড়াতাড়ি",
+    "category": "দৈনন্দিন জীবন",
+    "kind": "word",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "دحين",
+    "pron": "দাহ্‌হীন",
+    "meaning": "এখন (হিজাজি)",
+    "category": "সময়",
+    "kind": "word",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "الحين",
+    "pron": "আলহীন",
+    "meaning": "এখন (নাজদি/উপসাগরীয়)",
+    "category": "সময়",
+    "kind": "word",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "بكرة",
+    "pron": "বুকরা",
+    "meaning": "আগামীকাল",
+    "category": "সময়",
+    "kind": "word",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "أمس",
+    "pron": "আমস",
+    "meaning": "গতকাল",
+    "category": "সময়",
+    "kind": "word",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "وين؟",
+    "pron": "ওয়েইন?",
+    "meaning": "কোথায়?",
+    "category": "প্রশ্নবোধক শব্দ",
+    "kind": "word",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "وش؟",
+    "pron": "উইশ?",
+    "meaning": "কী? (নাজদি)",
+    "category": "প্রশ্নবোধক শব্দ",
+    "kind": "word",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "ليش؟",
+    "pron": "লেইশ?",
+    "meaning": "কেন?",
+    "category": "প্রশ্নবোধক শব্দ",
+    "kind": "word",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "كم؟",
+    "pron": "কাম?",
+    "meaning": "কত?",
+    "category": "প্রশ্নবোধক শব্দ",
+    "kind": "word",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "متى؟",
+    "pron": "মাতা?",
+    "meaning": "কখন?",
+    "category": "প্রশ্নবোধক শব্দ",
+    "kind": "word",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "مين؟",
+    "pron": "মীন?",
+    "meaning": "কে?",
+    "category": "প্রশ্নবোধক শব্দ",
+    "kind": "word",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "أبغى",
+    "pron": "আবগা",
+    "meaning": "আমি চাই (হিজাজি)",
+    "category": "প্রয়োজনীয় শব্দ",
+    "kind": "word",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "أبي",
+    "pron": "আবি",
+    "meaning": "আমি চাই (নাজদি)",
+    "category": "প্রয়োজনীয় শব্দ",
+    "kind": "word",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "ما أبغى",
+    "pron": "মা আবগা",
+    "meaning": "আমি চাই না",
+    "category": "প্রয়োজনীয় শব্দ",
+    "kind": "phrase",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "ما أدري",
+    "pron": "মা আদরি",
+    "meaning": "আমি জানি না",
+    "category": "প্রয়োজনীয় শব্দ",
+    "kind": "phrase",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "ما فهمت",
+    "pron": "মা ফাহিমত",
+    "meaning": "আমি বুঝিনি",
+    "category": "প্রয়োজনীয় শব্দ",
+    "kind": "phrase",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "افتح",
+    "pron": "ইফতাহ",
+    "meaning": "খুলুন",
+    "category": "কর্মক্ষেত্র",
+    "kind": "word",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "سكر",
+    "pron": "সাক্কির",
+    "meaning": "বন্ধ করুন",
+    "category": "কর্মক্ষেত্র",
+    "kind": "word",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "انتظر",
+    "pron": "ইন্তাজির",
+    "meaning": "অপেক্ষা করুন",
+    "category": "কর্মক্ষেত্র",
+    "kind": "word",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "تعال",
+    "pron": "তা'আল",
+    "meaning": "এদিকে আসুন (পুরুষকে)",
+    "category": "কর্মক্ষেত্র",
+    "kind": "word",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "روح",
+    "pron": "রূহ",
+    "meaning": "যান",
+    "category": "কর্মক্ষেত্র",
+    "kind": "word",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "تعال هنا",
+    "pron": "তা'আল হিনা",
+    "meaning": "এখানে আসুন (পুরুষকে)",
+    "category": "কর্মক্ষেত্র",
+    "kind": "phrase",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "وين الحمام؟",
+    "pron": "ওয়েইন আল-হাম্মাম?",
+    "meaning": "বাথরুম কোথায়?",
+    "category": "যাতায়াত",
+    "kind": "phrase",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "وين السوق؟",
+    "pron": "ওয়েইন আস-সুগ?",
+    "meaning": "বাজার কোথায়?",
+    "category": "যাতায়াত",
+    "kind": "phrase",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "كم الحساب؟",
+    "pron": "কাম আল-হিসাব?",
+    "meaning": "বিল কত?",
+    "category": "কেনাকাটা",
+    "kind": "phrase",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "غالي",
+    "pron": "গালি",
+    "meaning": "দামি",
+    "category": "কেনাকাটা",
+    "kind": "word",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "رخيص",
+    "pron": "রাখিস",
+    "meaning": "সস্তা",
+    "category": "কেনাকাটা",
+    "kind": "word",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "أبغى هذا",
+    "pron": "আবগা হাদা",
+    "meaning": "আমি এটা চাই",
+    "category": "কেনাকাটা",
+    "kind": "phrase",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "ما عندي فلوس",
+    "pron": "মা ইন্দি ফ্লুস",
+    "meaning": "আমার কাছে টাকা নেই",
+    "category": "কেনাকাটা",
+    "kind": "phrase",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "ممكن تخفض السعر؟",
+    "pron": "মুমকিন তুখাফ্ফিদ আস-সি'র?",
+    "meaning": "দাম একটু কমাবেন?",
+    "category": "কেনাকাটা",
+    "kind": "phrase",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "موية",
+    "pron": "মোইয়া",
+    "meaning": "পানি (কথ্য)",
+    "category": "খাবার ও পানীয়",
+    "kind": "word",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "قهوة",
+    "pron": "গাহওয়া",
+    "meaning": "কফি",
+    "category": "খাবার ও পানীয়",
+    "kind": "word",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "بدون سكر",
+    "pron": "বিদুন সুক্কার",
+    "meaning": "চিনি ছাড়া",
+    "category": "খাবার ও পানীয়",
+    "kind": "phrase",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "مع سكر",
+    "pron": "মা'আ সুক্কার",
+    "meaning": "চিনি দিয়ে",
+    "category": "খাবার ও পানীয়",
+    "kind": "phrase",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "الحساب لو سمحت",
+    "pron": "আল-হিসাব লাও সামাহত",
+    "meaning": "বিল দিন, দয়া করে",
+    "category": "রেস্টুরেন্ট",
+    "kind": "phrase",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "سفري",
+    "pron": "সাফারি",
+    "meaning": "পার্সেল / takeaway",
+    "category": "রেস্টুরেন্ট",
+    "kind": "word",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "محلي",
+    "pron": "মাহাল্লি",
+    "meaning": "এখানেই খাব",
+    "category": "রেস্টুরেন্ট",
+    "kind": "word",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "أنا جوعان",
+    "pron": "আনা জু'আন",
+    "meaning": "আমার ক্ষুধা লেগেছে (পুরুষ)",
+    "category": "স্বাস্থ্য",
+    "kind": "phrase",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "أنا جوعانة",
+    "pron": "আনা জু'আনা",
+    "meaning": "আমার ক্ষুধা লেগেছে (নারী)",
+    "category": "স্বাস্থ্য",
+    "kind": "phrase",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "أنا تعبان",
+    "pron": "আনা তা'বান",
+    "meaning": "আমি ক্লান্ত (পুরুষ)",
+    "category": "স্বাস্থ্য",
+    "kind": "phrase",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "أنا تعبانة",
+    "pron": "আনা তা'বানা",
+    "meaning": "আমি ক্লান্ত (নারী)",
+    "category": "স্বাস্থ্য",
+    "kind": "phrase",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "عندي ألم",
+    "pron": "ইন্দি আলাম",
+    "meaning": "আমার ব্যথা আছে",
+    "category": "হাসপাতাল",
+    "kind": "phrase",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "أحتاج طبيب",
+    "pron": "আহতাজ তাবিব",
+    "meaning": "আমার ডাক্তার দরকার",
+    "category": "হাসপাতাল",
+    "kind": "phrase",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "اتصل بالشرطة",
+    "pron": "ইত্তাসিল বিশ-শুরতা",
+    "meaning": "পুলিশে ফোন করুন",
+    "category": "জরুরি অবস্থা",
+    "kind": "phrase",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "ساعدني",
+    "pron": "সা'ইদনি",
+    "meaning": "আমাকে সাহায্য করুন",
+    "category": "জরুরি অবস্থা",
+    "kind": "word",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "أنا من بنغلاديش",
+    "pron": "আনা মিন বাংলাদেশ",
+    "meaning": "আমি বাংলাদেশ থেকে এসেছি",
+    "category": "পরিচয়",
+    "kind": "phrase",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "أنا أشتغل هنا",
+    "pron": "আনা আশতাগিল হিনা",
+    "meaning": "আমি এখানে কাজ করি",
+    "category": "কর্মক্ষেত্র",
+    "kind": "phrase",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "متى الدوام؟",
+    "pron": "মাতা আদ-দাওয়াম?",
+    "meaning": "ডিউটি কখন?",
+    "category": "কর্মক্ষেত্র",
+    "kind": "phrase",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "خلصت الشغل",
+    "pron": "খাল্লাসত আশ-শুগল",
+    "meaning": "আমি কাজ শেষ করেছি",
+    "category": "কর্মক্ষেত্র",
+    "kind": "phrase",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "عندي إجازة",
+    "pron": "ইন্দি ইজাজা",
+    "meaning": "আমার ছুটি আছে",
+    "category": "কর্মক্ষেত্র",
+    "kind": "phrase",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "وين المدير؟",
+    "pron": "ওয়েইন আল-মুদির?",
+    "meaning": "ম্যানেজার কোথায়?",
+    "category": "কর্মক্ষেত্র",
+    "kind": "phrase",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "ما في مشكلة",
+    "pron": "মা ফি মুশকিলা",
+    "meaning": "কোনো সমস্যা নেই",
+    "category": "দৈনন্দিন জীবন",
+    "kind": "phrase",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "في مشكلة",
+    "pron": "ফি মুশকিলা",
+    "meaning": "সমস্যা আছে",
+    "category": "দৈনন্দিন জীবন",
+    "kind": "phrase",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "دقيقة",
+    "pron": "দাগীগা",
+    "meaning": "এক মিনিট",
+    "category": "সময়",
+    "kind": "word",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "الحين أجي",
+    "pron": "আলহীন আজি",
+    "meaning": "আমি এখনই আসছি",
+    "category": "দৈনন্দিন জীবন",
+    "kind": "phrase",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "بكم هذا؟",
+    "pron": "বিকাম হাদা?",
+    "meaning": "এটার দাম কত?",
+    "category": "কেনাকাটা",
+    "kind": "phrase",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "وين أقرب صيدلية؟",
+    "pron": "ওয়েইন আগরাব সাইদালিয়্যা?",
+    "meaning": "কাছের ফার্মেসি কোথায়?",
+    "category": "হাসপাতাল",
+    "kind": "phrase",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "أحتاج شاحن",
+    "pron": "আহতাজ শাহিন",
+    "meaning": "আমার চার্জার দরকার",
+    "category": "প্রযুক্তি",
+    "kind": "phrase",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "جوالي خربان",
+    "pron": "জাওয়ালি খারবান",
+    "meaning": "আমার মোবাইল নষ্ট",
+    "category": "প্রযুক্তি",
+    "kind": "phrase",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "ما عندي شبكة",
+    "pron": "মা ইন্দি শাবাকা",
+    "meaning": "আমার নেটওয়ার্ক নেই",
+    "category": "প্রযুক্তি",
+    "kind": "phrase",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "ارسل الموقع",
+    "pron": "ইরসিল আল-মাওগি'",
+    "meaning": "লোকেশন পাঠান",
+    "category": "যাতায়াত",
+    "kind": "phrase",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "أنا بالطريق",
+    "pron": "আনা বিত-তারীগ",
+    "meaning": "আমি পথে আছি",
+    "category": "যাতায়াত",
+    "kind": "phrase",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "وصلت",
+    "pron": "ওয়াসালত",
+    "meaning": "আমি পৌঁছে গেছি",
+    "category": "যাতায়াত",
+    "kind": "word",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "وين الموقف؟",
+    "pron": "ওয়েইন আল-মাওগিফ?",
+    "meaning": "পার্কিং কোথায়?",
+    "category": "যাতায়াত",
+    "kind": "phrase",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "يمين",
+    "pron": "ইয়ামিন",
+    "meaning": "ডান",
+    "category": "দিকনির্দেশ",
+    "kind": "word",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "يسار",
+    "pron": "ইয়াসার",
+    "meaning": "বাম",
+    "category": "দিকনির্দেশ",
+    "kind": "word",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "سيدا",
+    "pron": "সীদা",
+    "meaning": "সোজা (উপসাগরীয় কথ্য)",
+    "category": "দিকনির্দেশ",
+    "kind": "word",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "قريب",
+    "pron": "গারীব",
+    "meaning": "কাছে",
+    "category": "দিকনির্দেশ",
+    "kind": "word",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "بعيد",
+    "pron": "বা'ঈদ",
+    "meaning": "দূরে",
+    "category": "দিকনির্দেশ",
+    "kind": "word",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "الله يعطيك العافية",
+    "pron": "আল্লাহ ইয়া'তিক আল-আফিয়া",
+    "meaning": "আল্লাহ আপনাকে শক্তি দিন / ধন্যবাদ",
+    "category": "অভিবাদন",
+    "kind": "phrase",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "ما قصرت",
+    "pron": "মা গাসসারত",
+    "meaning": "আপনি অনেক সাহায্য করেছেন",
+    "category": "অভিবাদন",
+    "kind": "phrase",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "تفضل",
+    "pron": "তাফাদ্দাল",
+    "meaning": "এই নিন / আসুন",
+    "category": "অভিবাদন",
+    "kind": "word",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "سم",
+    "pron": "সাম্ম",
+    "meaning": "বলুন / শুনছি",
+    "category": "অভিবাদন",
+    "kind": "word",
+    "dialect": "saudi"
+  },
+  {
+    "ar": "أوكي",
+    "pron": "ওকে",
+    "meaning": "ঠিক আছে",
+    "category": "দৈনন্দিন জীবন",
+    "kind": "word",
+    "dialect": "saudi"
+  }
+]
